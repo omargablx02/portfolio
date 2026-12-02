@@ -43,7 +43,7 @@ Career Objective + Certifications · Contact
 
 ## Projects
 
-Rocky Linux Remote Access Lab · Microsoft 365 Admin Center Lab · Active
+Rocky Linux Remote Access Lab · Microsoft 365 L1 Support Lab · Active
 Directory Automation · PC Testing Toolkit · ICONS · Infrastructure Automation
 and Shell Scripting · Enterprise Network Design · Python Projects and Problem
 Solving.
