@@ -240,7 +240,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
             });
         }, {
-            threshold: 0.15,
+            // Any visible pixel triggers the reveal. A percentage threshold
+            // breaks tall sections (the projects grid can be taller than the
+            // viewport), which left them stuck at opacity 0.
+            threshold: 0,
             rootMargin: '0px 0px -50px 0px'
         });
 
