@@ -131,7 +131,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // ==========================================================================
     const typingText = document.getElementById('typing-text');
     if (typingText) {
-        const words = ['Service Desk & ITIL', 'Microsoft 365 Administration', 'Active Directory & Windows Server', 'L1/L2 End-User Support', 'PowerShell & Python Automation'];
+        const words = ['Service Desk & ITIL', 'Microsoft 365 Administration', 'Active Directory', 'Hikvision CCTV & NVR', 'L1/L2 End-User Support', 'PowerShell & Python'];
         let wordIndex = 0;
         let charIndex = 0;
         let isDeleting = false;
