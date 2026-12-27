@@ -6,7 +6,7 @@ Live site is served from GitHub Pages (branch: `main`).
 CV used on the site: `Omar_Ashraf_CV.pdf` (same byte-for-byte file as the approved CV).
 
 The content follows the approved CV in `D:\Freebuff\cv\ats\Omar_Ashraf_CV.pdf`.
-There is no visa or relocation line anywhere. Lab work is labelled as lab/self-study.
+Lab work is labelled as lab/self-study.
 
 ## Stack
 
